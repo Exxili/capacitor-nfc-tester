@@ -1,0 +1,29 @@
+{
+  "name": "capacitor-nfc-tester",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cap:sync": "npx cap sync",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:open:android": "npx cap open android",
+    "cap:open:ios": "npx cap open ios",
+    "native:android": "npm run build && npm run cap:sync && npm run cap:open:android",
+    "native:ios": "npm run build && npm run cap:sync && npm run cap:open:ios"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.5.0",
+    "@capacitor/cli": "^7.5.0",
+    "@capacitor/core": "^7.5.0",
+    "@capacitor/ios": "^7.5.0",
+    "@exxili/capacitor-nfc": "file:../capacitor-nfc/exxili-capacitor-nfc-0.0.13.tgz"
+  }
+}
